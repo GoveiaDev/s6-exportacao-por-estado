@@ -74,9 +74,9 @@ exportação do Pará e 23% da de Minas. O mesmo preço pesa diferente em cada u
 
 ## Atualização
 
-Toda segunda-feira, um GitHub Actions (`.github/workflows/atualizar.yml`) pergunta ao Comex Stat
-qual é o último mês, baixa a série de novo, gera `painel/dados.json`, confere as somas contra o
-total oficial (`tests/`) e publica só se algo mudou e a conferência passou.
+Os dados vão até novembro de 2026. `baixar_dados.py` pergunta ao Comex Stat qual é o último mês e
+baixa a série de novo, `exportar.py` gera `painel/dados.json` e `tests/` confere as somas contra o
+total oficial. A rotina semanal automática ainda não está ligada.
 
 ## Como rodar
 
