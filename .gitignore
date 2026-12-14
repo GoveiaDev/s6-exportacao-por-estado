@@ -1,0 +1,12 @@
+.venv/
+dados/
+post-linkedin.md
+post-linkedin-colar.txt
+capa-post.png
+__pycache__/
+video-post.mp4
+video.js
+gravar_video.js
+capa-post.png
+app/node_modules/
+app/dist/
